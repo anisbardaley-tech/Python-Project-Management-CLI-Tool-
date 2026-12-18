@@ -1,0 +1,17 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+rich = ">=13.0.0,<15.0.0"
+
+[dev-packages]
+pytest = ">=8.0.0"
+
+[requires]
+python_version = "3"
+
+[scripts]
+tracker = "python -m project_tracker"
+test = "python -m pytest"

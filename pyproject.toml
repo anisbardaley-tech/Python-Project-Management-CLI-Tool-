@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-tracker-cli"
+version = "1.0.0"
+description = "A multi-user command-line project and task tracker with JSON persistence"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["rich>=13.0.0,<15.0.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+project-tracker = "project_tracker.cli:main"
+
+[tool.setuptools]
+packages = ["project_tracker"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

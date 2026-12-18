@@ -1,0 +1,5 @@
+# Install with: python -m pip install -r requirements.txt
+rich>=13.0.0,<15.0.0
+
+# Test/development dependency (see pyproject.toml extras as well)
+pytest>=8.0.0
